@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
+- [Amazon Ergo: what it costs in AUD, who it's for, and can your PC run it?](https://samedayai.co/guides/amazon-ergo?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
+- [llm.asm: the free AI that boots with no Windows or Linux, and who it is really for](https://samedayai.co/guides/llm-asm?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
 - [Strata: the free app that runs a 35B AI model on a 6 GB graphics card](https://samedayai.co/guides/strata?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>14 Dec 2026</sub>
 - [Nanbeige 4.3 3B: a tiny free AI agent model that runs on an 8 GB PC](https://samedayai.co/guides/nanbeige-4-3-3b?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>14 Dec 2026</sub>
 - [Gemini Transcribe 1: is it free, what it costs in AUD, and should you use it over Whisper?](https://samedayai.co/guides/gemini-transcribe?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>13 Dec 2026</sub>
-- [Cohere Transcribe 2: free speech-to-text that runs on your own laptop](https://samedayai.co/guides/cohere-transcribe-2?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>13 Dec 2026</sub>
-- [ACE Music V1 Flash: make whole songs with vocals on your own PC, free](https://samedayai.co/guides/ace-music-flash?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>13 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
