@@ -1,0 +1,35 @@
+name: Update latest guides
+
+on:
+  schedule:
+    - cron: "30 21 * * *"   # daily, 07:30 in eastern Australia (after the morning guide goes live)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: latest-guides
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Write the 5 newest guides into README.md
+        run: python .github/scripts/latest_guides.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Update latest guides"
+          git push
