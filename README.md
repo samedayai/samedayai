@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
-- [Amazon Ergo: what it costs in AUD, who it's for, and can your PC run it?](https://samedayai.co/guides/amazon-ergo?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
+- [DeepSeek V4.1 Flash 1214: can your PC run it? You need about 64 GB of memory](https://samedayai.co/guides/deepseek-v4-1-flash-1214?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
+- [Ideogram 4.6 Dev: edit photos with AI on your own PC, and it has run on 8 GB](https://samedayai.co/guides/ideogram-4-6-dev?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
+- [llmfit: the free tool that checks which AI models fit your PC (we ran it)](https://samedayai.co/guides/llmfit?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
 - [llm.asm: the free AI that boots with no Windows or Linux, and who it is really for](https://samedayai.co/guides/llm-asm?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
-- [Strata: the free app that runs a 35B AI model on a 6 GB graphics card](https://samedayai.co/guides/strata?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>14 Dec 2026</sub>
-- [Nanbeige 4.3 3B: a tiny free AI agent model that runs on an 8 GB PC](https://samedayai.co/guides/nanbeige-4-3-3b?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>14 Dec 2026</sub>
-- [Gemini Transcribe 1: is it free, what it costs in AUD, and should you use it over Whisper?](https://samedayai.co/guides/gemini-transcribe?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>13 Dec 2026</sub>
+- [Amazon Ergo: what it costs in AUD, who it's for, and can your PC run it?](https://samedayai.co/guides/amazon-ergo?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
