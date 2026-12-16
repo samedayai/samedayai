@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
-- [DeepSeek V4.1 Flash 1214: can your PC run it? You need about 64 GB of memory](https://samedayai.co/guides/deepseek-v4-1-flash-1214?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
+- [Ollama vs LM Studio: which one should you install?](https://samedayai.co/guides/ollama-vs-lm-studio?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>17 Dec 2026</sub>
 - [Ideogram 4.6 Dev: edit photos with AI on your own PC, and it has run on 8 GB](https://samedayai.co/guides/ideogram-4-6-dev?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
-- [llmfit: the free tool that checks which AI models fit your PC (we ran it)](https://samedayai.co/guides/llmfit?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
-- [llm.asm: the free AI that boots with no Windows or Linux, and who it is really for](https://samedayai.co/guides/llm-asm?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
-- [Amazon Ergo: what it costs in AUD, who it's for, and can your PC run it?](https://samedayai.co/guides/amazon-ergo?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>15 Dec 2026</sub>
+- [How to turn writing into a voice for free, in your browser (we tried it offline)](https://samedayai.co/guides/kokoro-text-to-speech-browser?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
+- [How to run a free AI chat on your own PC with Ollama and Gemma 4](https://samedayai.co/guides/gemma-4-ollama-windows?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
+- [How to make a song on your own PC for free with ACE-Step 1.5](https://samedayai.co/guides/ace-step-1-5-song-maker?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
