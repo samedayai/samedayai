@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
+- [ChatGPT price in Australia: Go is A$13, Plus is A$30, and who can stay on Free](https://samedayai.co/guides/chatgpt-price-australia?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
+- [OpenAI Skydive isn't on Windows yet. Opensky is free and is, with some rough edges](https://samedayai.co/guides/opensky-skydive-alternative?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
+- [Mistral 5 Nano: can your PC run it? Plan on 64 GB of memory, and wait a little](https://samedayai.co/guides/mistral-5-nano?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
+- [Is Ollama safe? What stays on your PC, what doesn't, and the setting to leave off](https://samedayai.co/guides/is-ollama-safe?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
 - [Ollama vs LM Studio: which one should you install?](https://samedayai.co/guides/ollama-vs-lm-studio?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>17 Dec 2026</sub>
-- [Ideogram 4.6 Dev: edit photos with AI on your own PC, and it has run on 8 GB](https://samedayai.co/guides/ideogram-4-6-dev?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
-- [How to turn writing into a voice for free, in your browser (we tried it offline)](https://samedayai.co/guides/kokoro-text-to-speech-browser?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
-- [How to run a free AI chat on your own PC with Ollama and Gemma 4](https://samedayai.co/guides/gemma-4-ollama-windows?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
-- [How to make a song on your own PC for free with ACE-Step 1.5](https://samedayai.co/guides/ace-step-1-5-song-maker?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>16 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
