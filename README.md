@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
-- [ChatGPT price in Australia: Go is A$13, Plus is A$30, and who can stay on Free](https://samedayai.co/guides/chatgpt-price-australia?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
+- [Meta Muse 2: is Muse Video 2 free, what it costs in AUD, and how to use it](https://samedayai.co/guides/meta-muse-2?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
 - [OpenAI Skydive isn't on Windows yet. Opensky is free and is, with some rough edges](https://samedayai.co/guides/opensky-skydive-alternative?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
 - [Mistral 5 Nano: can your PC run it? Plan on 64 GB of memory, and wait a little](https://samedayai.co/guides/mistral-5-nano?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
 - [Is Ollama safe? What stays on your PC, what doesn't, and the setting to leave off](https://samedayai.co/guides/is-ollama-safe?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
-- [Ollama vs LM Studio: which one should you install?](https://samedayai.co/guides/ollama-vs-lm-studio?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>17 Dec 2026</sub>
+- [ChatGPT price in Australia: Go is A$13, Plus is A$30, and who can stay on Free](https://samedayai.co/guides/chatgpt-price-australia?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
