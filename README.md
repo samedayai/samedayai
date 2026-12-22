@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
+- [VoiceStudio: free AI voices on your own PC, even with no graphics card](https://samedayai.co/guides/voicestudio?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>23 Dec 2026</sub>
 - [Immich: a free Google Photos alternative that runs on your own PC with 6 GB of RAM](https://samedayai.co/guides/immich?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>22 Dec 2026</sub>
+- [How to use Ollama: free AI on your own computer, step by step](https://samedayai.co/guides/how-to-use-ollama?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>22 Dec 2026</sub>
 - [Can you run AI without a graphics card? What works on 8, 16 and 32 GB of RAM](https://samedayai.co/guides/run-ai-without-a-graphics-card?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>21 Dec 2026</sub>
 - [Can you run Muse Glimmer 1.5 locally? Meta's free 30B model needs about 16 GB for the 4-bit file](https://samedayai.co/guides/muse-glimmer-1-5?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>20 Dec 2026</sub>
-- [OpenAI Skydive isn't on Windows yet. Opensky is free and is, with some rough edges](https://samedayai.co/guides/opensky-skydive-alternative?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
-- [Mistral 5 Nano: can your PC run it? Plan on 64 GB of memory, and wait a little](https://samedayai.co/guides/mistral-5-nano?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>18 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
