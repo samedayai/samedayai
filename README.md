@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
+- [How to run AI locally on Android and iPhone, free and offline](https://samedayai.co/guides/run-ai-offline-on-phone?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>27 Dec 2026</sub>
+- [How to use Jan AI: a free ChatGPT alternative that runs offline](https://samedayai.co/guides/jan-ai?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>27 Dec 2026</sub>
 - [What PC do you need for AI? What 4, 8, 12, 16 and 24 GB graphics cards can run](https://samedayai.co/guides/what-pc-do-you-need-for-ai?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>26 Dec 2026</sub>
+- [How to test a business idea with free AI before you spend money](https://samedayai.co/guides/how-to-validate-a-business-idea?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>26 Dec 2026</sub>
 - [FLUX 3 Image Klein: a free AI image generator for an 8 GB graphics card](https://samedayai.co/guides/flux-3-image-klein?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>26 Dec 2026</sub>
-- [Neutrino-2 AI model: can an 8 GB graphics card really run it?](https://samedayai.co/guides/neutrino-2?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>25 Dec 2026</sub>
-- [Muse in WhatsApp: what you can turn off, and what you can't](https://samedayai.co/guides/turn-off-muse-whatsapp?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>25 Dec 2026</sub>
-- [Loyal 6GB: a 27B AI in one 6.16 GB file. Can your PC run it?](https://samedayai.co/guides/loyal-6gb?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>24 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
