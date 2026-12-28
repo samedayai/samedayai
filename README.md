@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
+- [Is Ultimate Vocal Remover free? How to take the vocals out of a song on your PC](https://samedayai.co/guides/ultimate-vocal-remover?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
+- [Is Upscayl free? How to use it, and what your PC needs](https://samedayai.co/guides/upscayl?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
 - [Why does AI need a GPU? We ran the same AI on both chips](https://samedayai.co/guides/why-does-ai-need-a-gpu?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>28 Dec 2026</sub>
 - [Is LTX Desktop free? What your PC needs to make AI video at home](https://samedayai.co/guides/ltx-desktop?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>28 Dec 2026</sub>
 - [How to use Jan AI: a free ChatGPT alternative that runs offline](https://samedayai.co/guides/jan-ai?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>27 Dec 2026</sub>
-- [How to run AI locally on Android and iPhone, free and offline](https://samedayai.co/guides/run-ai-offline-on-phone?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>27 Dec 2026</sub>
-- [What PC do you need for AI? What 4, 8, 12, 16 and 24 GB graphics cards can run](https://samedayai.co/guides/what-pc-do-you-need-for-ai?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>26 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
