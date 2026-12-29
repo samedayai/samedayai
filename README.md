@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
-- [Is Ultimate Vocal Remover free? How to take the vocals out of a song on your PC](https://samedayai.co/guides/ultimate-vocal-remover?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
+- [Is rembg free? How to remove photo backgrounds offline on your PC](https://samedayai.co/guides/rembg?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>30 Dec 2026</sub>
+- [Google says an intruder copied Gemini model code. What it means for your account](https://samedayai.co/news/google-gemini-model-code-stolen?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>30 Dec 2026</sub>
 - [Is Upscayl free? How to use it, and what your PC needs](https://samedayai.co/guides/upscayl?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
-- [Why does AI need a GPU? We ran the same AI on both chips](https://samedayai.co/guides/why-does-ai-need-a-gpu?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>28 Dec 2026</sub>
-- [Is LTX Desktop free? What your PC needs to make AI video at home](https://samedayai.co/guides/ltx-desktop?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>28 Dec 2026</sub>
-- [How to use Jan AI: a free ChatGPT alternative that runs offline](https://samedayai.co/guides/jan-ai?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>27 Dec 2026</sub>
+- [Is Ultimate Vocal Remover free? How to take the vocals out of a song on your PC](https://samedayai.co/guides/ultimate-vocal-remover?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
+- [Claude Desktop had a hidden device check. Update the app to remove it](https://samedayai.co/news/claude-desktop-hidden-device-check?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
