@@ -40,11 +40,11 @@
 
 ### Latest guides
 <!-- LATEST:START -->
+- [Is gpt-oss free? How to run OpenAI's open model on your own PC](https://samedayai.co/guides/gpt-oss?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>31 Dec 2026</sub>
 - [Is rembg free? How to remove photo backgrounds offline on your PC](https://samedayai.co/guides/rembg?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>30 Dec 2026</sub>
+- [How to use Claude with Blender: is it free, and 7 prompts to copy](https://samedayai.co/guides/claude-blender?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>30 Dec 2026</sub>
 - [Google says an intruder copied Gemini model code. What it means for your account](https://samedayai.co/news/google-gemini-model-code-stolen?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>30 Dec 2026</sub>
 - [Is Upscayl free? How to use it, and what your PC needs](https://samedayai.co/guides/upscayl?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
-- [Is Ultimate Vocal Remover free? How to take the vocals out of a song on your PC](https://samedayai.co/guides/ultimate-vocal-remover?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
-- [Claude Desktop had a hidden device check. Update the app to remove it](https://samedayai.co/news/claude-desktop-hidden-device-check?utm_source=github&utm_medium=profile&utm_campaign=latest) <sub>29 Dec 2026</sub>
 <!-- LATEST:END -->
 
 <sub>Updated daily from our <a href="https://samedayai.co/feed.xml">RSS feed</a>.</sub>
